@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/src/style.css" rel="stylesheet">
+</head>
+<body class="flex md:flex-row flex-col bg-black font-bold font-sans">
+
+  <div class="flex z-20 justify-between items-center w-full text-[12px] h-30 bg-black border-b-2 fixed font-normal text-white">
+    <img class="w-40" src="./src/assets/n.png">
+    <div class="justify-between items-center w-160 md:flex hidden">
+      <h1 class="font-bold">Strona glowna</h1>
+      <h2>Seriale i programy</h2>
+      <h2>Filmy</h2>
+      <h2>Moja lista</h2>
+      <h2>Przegladaj wg jezyka</h2>
+    </div>
+
+    <div class="flex justify-around items-center w-50">
+      <h1>Uzytkownik</h1>
+      <div class="w-15 h-15 rounded-md bg-white"></div>
+    </div>
+  </div>
+
+  <div class="md:w-full w-280 bg-no-repeat bg-contain min-h-screen bg-[url(/src/assets/bb.png)] md:bg-cover bg-black"></div>
+
+  <div class="flex w-100 justify-around h-20 absolute z-10 bottom-75 left-20">
+    <button class="w-[30%] border bg-white border-gray-400 rounded-md cursor-grab">Odtworz</button>
+    <button class="bg-gray-500 w-[65%] text-white h-full rounded-md cursor-grab">Wiecej informacji</button>
+  </div>
+
+  <div class="flex md:flex-row flex-col absolute bottom-20 left-20 h-50 w-[80%] rounded-md">
+    <container class="flex mb-20">
+      <div class="h-60 w-75 bg-[url(/src/assets/ed.png)] bg-cover rounded-xl border border-gray-400"></div>
+      <div class="h-60 w-75 bg-[url(/src/assets/house.png)] bg-cover rounded-xl border border-gray-400"></div>
+    </container>
+
+    <container class="flex mb-20">
+      <div class="h-60 w-75 bg-[url(/src/assets/arc.png)] bg-cover rounded-xl border border-gray-400"></div>
+      <div class="h-60 w-75 bg-[url(/src/assets/ed.png)] bg-cover rounded-xl border border-gray-400"></div>
+    </container>
+
+    <container class="flex">
+      <div class="h-60 w-75 bg-[url(/src/assets/house.png)] bg-cover rounded-xl border border-gray-400"></div>
+      <div class="h-60 w-75 bg-[url(/src/assets/arc.png)] bg-cover rounded-xl border border-gray-400"></div>
+    </container>
+  </div>
+</body>
+</html>
